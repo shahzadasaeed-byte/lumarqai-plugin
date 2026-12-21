@@ -1,14 +1,15 @@
 # Lumarq AI plugin
 
 Connects an AI agent to Lumarq AI's MCP server (`https://lumarqai.com/mcp`) and adds
-seven workflows as skills:
+eight workflows as skills:
 
 | Skill | What it does |
 | --- | --- |
 | `lumarq-launch-campaign` | Plans a campaign from a goal and budget, reviews it with you, creates it paused |
 | `lumarq-performance-review` | Results for a period against the one before; best and worst campaigns, audiences, placements |
 | `lumarq-audit-and-fix` | Audits for wasted spend and tired ads; applies only the fixes you approve |
-| `lumarq-refresh-ad-copy` | Finds ads that are wearing out and writes new copy |
+| `lumarq-refresh-ad-copy` | Finds ads that are wearing out, writes new copy and swaps it in |
+| `lumarq-optimise-account` | Proposes budget shifts, bid caps and copy refreshes; carries out only the ones you approve |
 | `lumarq-build-audiences` | Builds retargeting, customer and lookalike audiences and uses them in a campaign |
 | `lumarq-check-setup` | Shows which accounts are connected and what is missing |
 | `lumarq-plan-content-week` | Writes a week of posts as drafts and schedules the approved ones |
