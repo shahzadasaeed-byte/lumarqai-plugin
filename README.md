@@ -4,7 +4,7 @@ Run Facebook and Instagram ads and social posts from your AI agent with
 [Lumarq AI](https://lumarqai.com).
 
 The plugin connects your agent to Lumarq's MCP server (`https://lumarqai.com/mcp`) and
-adds ten workflows as skills:
+adds eleven workflows as skills:
 
 | Skill | What it does |
 | --- | --- |
@@ -16,6 +16,7 @@ adds ten workflows as skills:
 | `lumarq-build-audiences` | Builds retargeting, customer and lookalike audiences and uses them in a campaign |
 | `lumarq-research-competitors` | Shows what competitors advertise, what their long-running ads share, and ideas from the gaps |
 | `lumarq-check-tracking` | Checks the pixel and Conversions API, then finds where people drop off before buying |
+| `lumarq-clients-overview` | One look across the ad accounts of all your workspaces, then a report link to send a client |
 | `lumarq-check-setup` | Shows which accounts are connected and what is missing |
 | `lumarq-plan-content-week` | Writes a week of posts as drafts and schedules the approved ones |
 
