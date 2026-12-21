@@ -1,0 +1,9 @@
+{
+  "name": "lumarq",
+  "version": "0.1.0",
+  "description": "Lumarq AI for your coding agent: plan, launch, review and audit Facebook and Instagram ads and plan posts, with approvals and Spend Guard. New campaigns are always created paused.",
+  "author": { "name": "Lumarq AI", "url": "https://lumarqai.com" },
+  "homepage": "https://lumarqai.com/connect-ai",
+  "repository": "https://github.com/shahzadasaeed-byte/lumarqai-plugin",
+  "keywords": ["ads", "meta", "facebook", "instagram", "marketing", "mcp"]
+}

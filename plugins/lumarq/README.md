@@ -1,0 +1,42 @@
+# Lumarq AI plugin
+
+Connects an AI agent to Lumarq AI's MCP server (`https://lumarqai.com/mcp`) and adds
+six workflows as skills:
+
+| Skill | What it does |
+| --- | --- |
+| `lumarq-launch-campaign` | Plans a campaign from a goal and budget, reviews it with you, creates it paused |
+| `lumarq-performance-review` | Results for a period against the one before; best and worst campaigns, audiences, placements |
+| `lumarq-audit-and-fix` | Audits for wasted spend and tired ads; applies only the fixes you approve |
+| `lumarq-refresh-ad-copy` | Finds ads that are wearing out and writes new copy |
+| `lumarq-check-setup` | Shows which accounts are connected and what is missing |
+| `lumarq-plan-content-week` | Writes a week of posts as drafts and schedules the approved ones |
+
+The first tool call opens Lumarq in your browser to sign in and choose what the agent may
+do (read, drafts, publishing, ad spend). Changes that publish or spend go through Lumarq
+Approvals and Spend Guard as your workspace requires; new campaigns are always paused.
+
+## Install
+
+**Claude Code**
+
+```
+/plugin marketplace add shahzadasaeed-byte/lumarqai-plugin
+/plugin install lumarq@lumarq
+```
+
+Then run `/mcp` and choose Lumarq to sign in.
+
+**Cursor**: add the server in Cursor's MCP settings (or `.cursor/mcp.json`):
+
+```json
+{ "mcpServers": { "lumarq": { "url": "https://lumarqai.com/mcp" } } }
+```
+
+and copy the `skills/` folders into `.cursor/skills/` (or your user skills folder).
+
+**Codex, Gemini CLI, Windsurf and other MCP apps**: add a remote (streamable HTTP) MCP
+server with the address `https://lumarqai.com/mcp`; sign-in is OAuth in the browser.
+The workflows are also offered by the server itself as MCP prompts.
+
+More help: https://lumarqai.com/connect-ai
