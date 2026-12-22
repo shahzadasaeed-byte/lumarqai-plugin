@@ -1,7 +1,7 @@
 # Lumarq AI plugin
 
 Connects an AI agent to Lumarq AI's MCP server (`https://lumarqai.com/mcp`) and adds
-eleven workflows as skills:
+twelve workflows as skills:
 
 | Skill | What it does |
 | --- | --- |
@@ -14,6 +14,7 @@ eleven workflows as skills:
 | `lumarq-research-competitors` | Shows what competitors advertise, what their long-running ads share, and ideas from the gaps |
 | `lumarq-check-tracking` | Checks the pixel and Conversions API, then finds where people drop off before buying |
 | `lumarq-clients-overview` | One look across the ad accounts of all your workspaces, then a report link to send a client |
+| `lumarq-plan-marketing-campaign` | Turns a sale or launch into one campaign: dates, budget, posts and a paused ad campaign, with results in one place |
 | `lumarq-check-setup` | Shows which accounts are connected and what is missing |
 | `lumarq-plan-content-week` | Writes a week of posts as drafts and schedules the approved ones |
 
