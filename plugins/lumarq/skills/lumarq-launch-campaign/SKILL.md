@@ -38,6 +38,6 @@ Daily budget: (from the person's request)
 3. Ask for the landing link and images (public https links), or a published post to promote, if they were not given.
 4. Call plan_ad_campaign with the goal, the budget in minor units, and any places, countries, link and media.
 5. Present the plan: objective and why, each audience (locations, ages, interests) and why it is worth testing, the ad copy, the budget. List anything in "missing" or "problems" and ask for it.
-6. Apply the person's edits to create_ad_campaign_input. When they confirm, call create_ad_campaign with it.
+6. Apply the person's edits to create_ad_campaign_input. When they give several images, or want to test texts, offer one ad with format dynamic (images plus primary_texts and headlines, e.g. from write_ad_copy) so Meta finds the best mix; for sales campaigns Lumarq makes one ad per version instead. When they confirm, call create_ad_campaign with it.
 7. If it needs approval, say so and stop. Otherwise read it back with list_ad_campaigns and confirm it exists, paused.
 8. Explain that nothing spends until it is resumed, and suggest running it 5–7 days before judging the audiences.
