@@ -1,14 +1,20 @@
+<p><img src="assets/lumarq-logo.svg" alt="Lumarq AI" width="72" height="72"></p>
+
 # Lumarq AI plugin
 
 Run Facebook and Instagram ads and social posts from your AI agent with
 [Lumarq AI](https://lumarqai.com).
 
 The plugin connects your agent to Lumarq's MCP server (`https://lumarqai.com/mcp`) and
-adds thirteen workflows as skills:
+adds seventeen workflows as skills (the first five are Lumarq playbooks):
 
 | Skill | What it does |
 | --- | --- |
 | `lumarq-launch-campaign` | Plans a campaign from a goal and budget, reviews it with you, creates it paused |
+| `lumarq-weekly-report` | One short report on the last 7 days: ads, posts, comments waiting, running campaigns and the week ahead |
+| `lumarq-monthly-audit` | Audits 30 days of ads against last month, checks tracking, and applies only the fixes you approve |
+| `lumarq-boost-winners` | Finds posts that did far better than usual and boosts the ones you pick, as paused campaigns |
+| `lumarq-seasonal-campaign` | Plans Ramadan, Eid, 11.11 or White Friday: dates from the calendar, posts in the right weeks, a paused ad campaign |
 | `lumarq-performance-review` | Results for a period against the one before; best and worst campaigns, audiences, placements |
 | `lumarq-audit-and-fix` | Audits for wasted spend and tired ads; applies only the fixes you approve |
 | `lumarq-refresh-ad-copy` | Finds ads that are wearing out, writes new copy and swaps it in |
