@@ -34,5 +34,5 @@ Period: (from the person's request)
 1. start_here, then get_ad_accounts_overview (scope all_workspaces). It covers only the workspaces this connection was allowed; mention any in skipped and why.
 2. Show one line per ad account: workspace, account, spend, results, cost per result and the change against the period before. Put flagged accounts first (login_expired, cost_up, results_down, no_spend).
 3. For the account that needs attention most, switch_workspace to its workspace when it is not the current one, then get_ad_performance for that account by name to find the campaign behind the change.
-4. Ad accounts can be named in any ads tool ("Haflakids") instead of their id; if a name matches several, ask which one.
+4. Ad accounts can be named in any ads tool ("Demo Shop") instead of their id; if a name matches several, ask which one.
 5. If asked to send a client their numbers: create_client_report in that client's workspace (show_spend false if they should not see money). Give the link once and say it works until revoke_client_report.
