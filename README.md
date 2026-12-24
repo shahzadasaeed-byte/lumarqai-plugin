@@ -2,8 +2,10 @@
 
 # Lumarq AI plugin
 
-Run Facebook and Instagram ads and social posts from your AI agent with
-[Lumarq AI](https://lumarqai.com).
+Run Facebook, Instagram and Google ads, social posts and WhatsApp conversations from
+your AI agent with [Lumarq AI](https://lumarqai.com): Google Search campaigns, keywords
+and search terms, Google Analytics, and WhatsApp chats, templates and broadcasts sit
+next to the Meta tools, all behind approvals and Spend Guard.
 
 The plugin connects your agent to Lumarq's MCP server (`https://lumarqai.com/mcp`) and
 adds seventeen workflows as skills (the first five are Lumarq playbooks):

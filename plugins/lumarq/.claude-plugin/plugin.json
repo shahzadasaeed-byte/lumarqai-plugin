@@ -1,7 +1,7 @@
 {
   "name": "lumarq",
-  "version": "0.9.1",
-  "description": "Lumarq AI for your coding agent: plan, launch, review and audit Facebook and Instagram ads and plan posts, with approvals and Spend Guard. New campaigns are always created paused.",
+  "version": "0.9.2",
+  "description": "Lumarq AI for your AI agent: plan, launch, review and audit Facebook, Instagram and Google Ads (Search campaigns, keywords and search terms), read Google Analytics, plan social posts and answer WhatsApp customers, with approvals and Spend Guard. New campaigns are always created paused.",
   "author": {
     "name": "Lumarq AI",
     "url": "https://lumarqai.com"
@@ -16,6 +16,9 @@
     "meta",
     "facebook",
     "instagram",
+    "google-ads",
+    "google-analytics",
+    "whatsapp",
     "marketing",
     "mcp"
   ]
