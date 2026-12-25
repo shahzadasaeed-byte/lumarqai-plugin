@@ -35,8 +35,8 @@ Daily budget: (from the person's request)
 
 1. start_here, then list_ad_accounts; pick the account and note its currency.
 2. find_boost_candidates for the period (default 30 days): posts published from Lumarq, ranked by engagement against the average.
-3. list_ad_campaigns: leave out posts that already have a boost campaign ("Boost …").
+3. list_ad_campaigns: leave out posts that already have a boost campaign ("Boost …" or "WhatsApp boost …").
 4. Show the top three with their numbers and why each stands out. If none is clearly above average, say so plainly and suggest posting more before boosting.
 5. Ask which to boost, the daily budget (never suggest one unless asked), for how many days, and who to reach. Use search_ad_targeting for places and interests, and take page_id from list_ad_assets.
-6. boost_post with the candidate's boost input, objective engagement unless the person wants visits (traffic). It is created paused, through approval.
+6. boost_post with the candidate's boost input, objective engagement unless the person wants visits (traffic). If they want people to message them on WhatsApp, add destination whatsapp (engagement only; it needs an added WhatsApp number). It is created paused, through approval.
 7. Read it back with list_ad_campaigns. Nothing spends until it is resumed with resume_ad_object; suggest checking results after 3–5 days.

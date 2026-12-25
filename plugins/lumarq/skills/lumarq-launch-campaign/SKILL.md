@@ -1,13 +1,13 @@
 ---
 name: lumarq-launch-campaign
-description: "Plan a Facebook/Instagram campaign from a goal and budget, review it with the person, and create it paused. Uses the Lumarq MCP server (lumarq tools)."
+description: "Plan a Facebook/Instagram or Google Search campaign from a goal and budget, review it with the person, and create it paused. Uses the Lumarq MCP server (lumarq tools)."
 ---
 
 <!-- Generated from the Lumarq MCP workflows (McpPrompts). Do not edit by hand. -->
 
 # Launch a campaign from a goal
 
-Plan a Facebook/Instagram campaign from a goal and budget, review it with the person, and create it paused.
+Plan a Facebook/Instagram or Google Search campaign from a goal and budget, review it with the person, and create it paused.
 
 ## What you need
 
@@ -35,7 +35,8 @@ Daily budget: (from the person's request)
 
 1. start_here, then list_ad_accounts. Pick the ad account (ask if there are several) and note its currency.
 2. If the daily budget is missing, ask for it. Do not suggest a number unless asked.
-3. Ask for the landing link and images (public https links), or a published post to promote, if they were not given.
+3. Google Ads account: ask for the page the ads open and a few words people search for, then call plan_search_campaign. Present each ad group (keywords with monthly searches and bids, headlines, descriptions), the negative keywords, the bidding and why, and the clicks-a-day estimate; list anything in "missing" or "problems". Apply the person's edits to create_search_campaign_input and, when they confirm, call create_search_campaign. Then continue at step 7.
+Facebook/Instagram account: ask for the landing link and images (public https links), or a published post to promote, if they were not given. If the person wants people to message them on WhatsApp, plan with destination whatsapp (it needs an added WhatsApp number).
 4. Call plan_ad_campaign with the goal, the budget in minor units, and any places, countries, link and media.
 5. Present the plan: objective and why, each audience (locations, ages, interests) and why it is worth testing, the ad copy, the budget. List anything in "missing" or "problems" and ask for it.
 6. Apply the person's edits to create_ad_campaign_input. When they give several images, or want to test texts, offer one ad with format dynamic (images plus primary_texts and headlines, e.g. from write_ad_copy) so Meta finds the best mix; for sales campaigns Lumarq makes one ad per version instead. When they confirm, call create_ad_campaign with it.
