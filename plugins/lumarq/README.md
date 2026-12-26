@@ -1,6 +1,6 @@
-# Lumarq AI plugin
+# LumarqAI plugin
 
-Connects an AI agent to Lumarq AI's MCP server: Facebook, Instagram and Google ads,
+Connects an AI agent to LumarqAI's MCP server: Facebook, Instagram and Google ads,
 Google Analytics, social posts and WhatsApp. It adds seventeen workflows as skills
 (the first five are Lumarq playbooks):
 

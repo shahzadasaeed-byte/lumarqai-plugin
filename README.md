@@ -1,9 +1,9 @@
-<p><img src="assets/lumarq-logo.svg" alt="Lumarq AI" width="72" height="72"></p>
+<p><img src="assets/lumarq-logo.svg" alt="LumarqAI" width="72" height="72"></p>
 
-# Lumarq AI plugin
+# LumarqAI plugin
 
 Run Facebook, Instagram and Google ads, social posts and WhatsApp conversations from
-your AI agent with [Lumarq AI](https://lumarqai.com): Google Search campaigns, keywords
+your AI agent with [LumarqAI](https://lumarqai.com): Google Search campaigns, keywords
 and search terms, Google Analytics, and WhatsApp chats, templates and broadcasts sit
 next to the Meta tools, all behind approvals and Spend Guard.
 
@@ -58,7 +58,7 @@ For Cursor, you can also copy the folders in `plugins/lumarq/skills/` into
 
 ## Support
 
-[Lumarq AI](https://lumarqai.com) ·
+[LumarqAI](https://lumarqai.com) ·
 [Privacy](https://lumarqai.com/privacy) · [Terms](https://lumarqai.com/terms)
 
-This repository is generated from the Lumarq AI source. Please open issues here.
+This repository is generated from the LumarqAI source. Please open issues here.

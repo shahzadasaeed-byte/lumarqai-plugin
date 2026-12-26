@@ -1,17 +1,17 @@
 {
   "name": "lumarq",
   "owner": {
-    "name": "Lumarq AI",
+    "name": "LumarqAI",
     "url": "https://lumarqai.com"
   },
   "metadata": {
-    "description": "Lumarq AI plugins: run Facebook, Instagram and Google ads, social posts and WhatsApp from your AI agent."
+    "description": "LumarqAI plugins: run Facebook, Instagram and Google ads, social posts and WhatsApp from your AI agent."
   },
   "plugins": [
     {
       "name": "lumarq",
       "source": "./plugins/lumarq",
-      "description": "Plan, launch, review and audit Facebook, Instagram and Google ads, plan posts and answer WhatsApp customers with Lumarq AI."
+      "description": "Plan, launch, review and audit Facebook, Instagram and Google ads, plan posts and answer WhatsApp customers with LumarqAI."
     }
   ]
 }
