@@ -32,7 +32,7 @@ Lumarq runs a business's social media and Meta (Facebook and Instagram) ads. Wor
 Brief: (from the person's request)
 
 1. start_here, then list_ad_accounts; pick the account.
-2. Find tired ads: run_ad_audit (creative_fatigue, high_frequency, ctr_drop findings) or get_ad_performance at ad level (rising frequency, falling CTR).
+2. Find tired ads: run_ad_audit (creative_fatigue, high_frequency, ctr_drop findings; for videos also video_fatigue and weak_hook) or get_ad_performance at ad level (rising frequency, falling CTR).
 3. If there is no brief, ask what the ads sell and the current offer.
 4. For each tired ad call write_ad_copy with the brief and its current text in avoid. Show the options side by side.
 5. When the person picks copy, call refresh_ad with the ad_id and the chosen primary_text, headline or description: it adds a copy of the ad with the new text in the same ad set and pauses the tired one (keep_old_running to test both). Ads that promote an existing post cannot change text: offer a new paused campaign with create_ad_campaign instead.
