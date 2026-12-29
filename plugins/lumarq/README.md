@@ -2,7 +2,7 @@
 
 Connects an AI agent to LumarqAI's MCP server: Facebook, Instagram and Google ads,
 Google Analytics, social posts and WhatsApp. It adds seventeen workflows as skills
-(the first five are Lumarq playbooks):
+(the first five are LumarqAI playbooks):
 
 | Skill | What it does |
 | --- | --- |
@@ -24,9 +24,9 @@ Google Analytics, social posts and WhatsApp. It adds seventeen workflows as skil
 | lumarq-check-setup | Shows which accounts are connected and what is missing |
 | lumarq-plan-content-week | Writes a week of posts as drafts and schedules the approved ones |
 
-The first tool call opens Lumarq in your browser to sign in and choose what the agent may
-do (read, drafts, publishing, ad spend). Changes that publish or spend go through Lumarq
+The first tool call opens LumarqAI in your browser to sign in and choose what the agent may
+do (read, drafts, publishing, ad spend). Changes that publish or spend go through LumarqAI
 Approvals and Spend Guard as your workspace requires; new campaigns are always paused.
 
 Install steps for Claude Code, Cursor and other MCP apps are in the README of the plugin
-repository and on the Connect AI page of the Lumarq website.
+repository and on the Connect AI page of the LumarqAI website.

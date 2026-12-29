@@ -7,8 +7,8 @@ your AI agent with [LumarqAI](https://lumarqai.com): Google Search campaigns, ke
 and search terms, Google Analytics, and WhatsApp chats, templates and broadcasts sit
 next to the Meta tools, all behind approvals and Spend Guard.
 
-The plugin connects your agent to Lumarq's MCP server (`https://lumarqai.com/mcp`) and
-adds seventeen workflows as skills (the first five are Lumarq playbooks):
+The plugin connects your agent to LumarqAI's MCP server (`https://lumarqai.com/mcp`) and
+adds seventeen workflows as skills (the first five are LumarqAI playbooks):
 
 | Skill | What it does |
 | --- | --- |
@@ -37,7 +37,7 @@ adds seventeen workflows as skills (the first five are Lumarq playbooks):
 /plugin install lumarq@lumarq
 ```
 
-Then run `/mcp` and choose Lumarq. Lumarq opens in your browser: sign in and choose what
+Then run `/mcp` and choose LumarqAI. LumarqAI opens in your browser: sign in and choose what
 the agent may do (read, drafts, publishing, ad spend) and which workspaces it may use.
 
 ## Other apps
@@ -51,10 +51,10 @@ For Cursor, you can also copy the folders in `plugins/lumarq/skills/` into
 
 ## Safety
 
-- Changes that publish or spend money go through Lumarq Approvals and Spend Guard, as your
+- Changes that publish or spend money go through LumarqAI Approvals and Spend Guard, as your
   workspace requires.
 - New campaigns are always created paused.
-- You can disconnect the agent at any time in Lumarq under Settings › AI.
+- You can disconnect the agent at any time in LumarqAI under Settings › AI.
 
 ## Support
 
