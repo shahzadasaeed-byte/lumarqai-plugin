@@ -5,13 +5,13 @@
     "url": "https://lumarqai.com"
   },
   "metadata": {
-    "description": "LumarqAI plugins: run Facebook, Instagram and Google ads, social posts and WhatsApp from your AI agent."
+    "description": "LumarqAI plugins: manage your Facebook and Instagram ads and posts from your AI agent."
   },
   "plugins": [
     {
       "name": "lumarq",
       "source": "./plugins/lumarq",
-      "description": "Plan, launch, review and audit Facebook, Instagram and Google ads, plan posts and answer WhatsApp customers with LumarqAI."
+      "description": "Plan, review and audit your Facebook and Instagram ads and posts with LumarqAI."
     }
   ]
 }

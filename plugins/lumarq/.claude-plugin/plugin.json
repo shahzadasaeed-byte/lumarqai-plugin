@@ -1,8 +1,8 @@
 {
   "name": "lumarq",
   "displayName": "LumarqAI",
-  "version": "0.9.16",
-  "description": "LumarqAI for your AI agent: plan, launch, review and audit Facebook, Instagram and Google Ads (Search campaigns, keywords and search terms), read Google Analytics, plan social posts and answer WhatsApp customers, with approvals and Spend Guard. New campaigns are always created paused.",
+  "version": "0.9.17",
+  "description": "Plan, review and audit your Facebook and Instagram ads and posts from Claude. Changes that publish or spend go through approval rules and spending limits, and new ad campaigns are always created paused. Requires a LumarqAI account on a paid plan.",
   "author": {
     "name": "LumarqAI",
     "url": "https://lumarqai.com"
