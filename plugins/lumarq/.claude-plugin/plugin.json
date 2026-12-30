@@ -1,8 +1,8 @@
 {
   "name": "lumarq",
   "displayName": "LumarqAI",
-  "version": "0.9.17",
-  "description": "Plan, review and audit your Facebook and Instagram ads and posts from Claude. Changes that publish or spend go through approval rules and spending limits, and new ad campaigns are always created paused. Requires a LumarqAI account on a paid plan.",
+  "version": "0.9.18",
+  "description": "Plan, review and audit Facebook and Instagram ads and posts. Its tools can also publish posts, reply to comments, message customers, spend ad budget, delete LumarqAI files and disconnect accounts, within the permissions you grant. By default, publishing, customer messages and ad changes wait for a person's approval, and new ad campaigns are created paused. Requires a LumarqAI account on a paid plan.",
   "author": {
     "name": "LumarqAI",
     "url": "https://lumarqai.com"

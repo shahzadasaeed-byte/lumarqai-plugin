@@ -49,10 +49,28 @@ Claude, ChatGPT, Cursor, Codex, Gemini CLI and other MCP apps can connect to
 For Cursor, you can also copy the folders in `plugins/lumarq/skills/` into
 `.cursor/skills/`.
 
+## What it can do in your name
+
+The server's tools do more than read reports. With the permissions you grant, they can:
+
+- **Publish** posts, and **schedule** approved posts to go out by themselves
+- **Send** public comment replies, WhatsApp messages and broadcasts to customers, and email
+  reports to members of your workspace
+- **Spend**: turn on ads and change budgets and bids; WhatsApp templates and broadcasts can also
+  cost money
+- **Delete** media files, ad monitors and scheduled briefs from LumarqAI
+- **Change access**: disconnect a platform login, add or remove the accounts your workspace
+  uses, and share an ad report by a link anyone can open
+
+By default, publishing now, replies, customer messages, ad changes and disconnecting a login
+wait for a person's approval in LumarqAI. Scheduling, deleting from LumarqAI, emailing reports,
+sharing report links and adding or removing accounts run straight away.
+[Every action and its tool names](plugins/lumarq/README.md#what-the-servers-tools-can-do-in-your-name).
+
 ## Safety
 
-- Changes that publish or spend money go through LumarqAI Approvals and Spend Guard, as your
-  workspace requires.
+- Budget changes are checked against your workspace's spending limits (Spend Guard).
+- A workspace set to Controlled Autonomy lets some changes run without waiting for a person.
 - New campaigns are always created paused.
 - You can disconnect the agent at any time in LumarqAI under Settings › AI.
 
