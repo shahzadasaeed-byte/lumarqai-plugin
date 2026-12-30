@@ -5,7 +5,9 @@
 Run Facebook, Instagram and Google ads, social posts and WhatsApp conversations from
 your AI agent with [LumarqAI](https://lumarqai.com): Google Search campaigns, keywords
 and search terms, Google Analytics, and WhatsApp chats, templates and broadcasts sit
-next to the Meta tools, all behind approvals and Spend Guard.
+next to the Meta tools. Not every platform is open to all customers yet. By default,
+publishing now, customer messages and ad changes wait for a person's approval;
+[other actions run straight away](#what-it-can-do-in-your-name).
 
 The plugin connects your agent to LumarqAI's MCP server (`https://lumarqai.com/mcp`) and
 adds seventeen workflows as skills (the first five are LumarqAI playbooks):
